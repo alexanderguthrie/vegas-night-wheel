@@ -1,5 +1,5 @@
-// Generated at build time. Cache version d5dfd3b29d48.
-const CACHE = 'pdv-d5dfd3b29d48';
+// Generated at build time. Cache version 7ab75b5d011e.
+const CACHE = 'pdv-7ab75b5d011e';
 const URLS = ["./","./assets/bungee-inline-latin-400-normal-DbnS7Vcy.woff","./assets/bungee-inline-latin-400-normal-o2cXPa_i.woff2","./assets/bungee-latin-400-normal-DA8IEVW_.woff","./assets/bungee-latin-400-normal-Dfnurram.woff2","./assets/index-CI_cdK1Z.css","./assets/index-DZ39UXhH.js","./assets/outfit-latin-ext-wght-normal-DdQaqQDo.woff2","./assets/outfit-latin-wght-normal-Bc-8i84L.woff2","./backgrounds/casino-bg-1080.webp","./backgrounds/casino-bg.jpg","./backgrounds/casino-bg.webp","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./index.html","./manifest.webmanifest","./models/wheel.glb"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(URLS)).then(() => self.skipWaiting()));

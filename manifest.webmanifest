@@ -1,7 +1,7 @@
 {
-  "name": "Vegas Night Wheel",
-  "short_name": "Vegas Night",
-  "description": "Minigame wheel for the progressive dinner's Las Vegas night.",
+  "name": "Las Vegas Wheel",
+  "short_name": "Las Vegas",
+  "description": "Minigame wheel for the progressive dinner's Las Vegas game.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
