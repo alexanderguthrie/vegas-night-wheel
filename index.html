@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#2a0410" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Vegas Night" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <title>Vegas Night Wheel</title>
+  <script type="module" crossorigin src="./assets/index-CuzZuWIE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DAOFiI9p.css">
+</head>
+<body>
+  <div id="app" class="app" data-state="Loading">
+    <div class="bg" id="bg"></div>
+    <canvas id="stage" class="stage"></canvas>
+
+    <header class="top">
+      <div class="brand">
+        <span class="brand-small">Progressive Dinner</span>
+        <span class="brand-big">Vegas Night</span>
+      </div>
+      <div class="top-right">
+        <div class="chip" id="remaining" aria-live="polite"></div>
+        <button class="icon-btn" id="hostBtn" type="button" aria-label="Host settings">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="bottom">
+      <button class="spin" id="spinBtn" type="button">
+        <span class="spin-label">Spin</span>
+      </button>
+    </div>
+
+    <section class="reveal" id="reveal" hidden aria-live="assertive">
+      <div class="marquee">
+        <div class="kicker" id="revealKicker">Next game</div>
+        <h1 class="winner" id="revealName"></h1>
+        <div class="actions">
+          <button class="btn primary" id="playBtn" type="button">Let's play</button>
+          <button class="btn ghost" id="voidBtn" type="button">Back to wheel, don't count it</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="host" id="host" hidden aria-label="Host settings">
+      <div class="host-head">
+        <h2>Host settings</h2>
+        <button class="btn primary small" id="hostDone" type="button">Done</button>
+      </div>
+      <div class="host-body">
+        <section>
+          <h3>Minigames <span class="muted" id="gameCount"></span></h3>
+          <p class="muted">Untick a game to take it off the wheel. 2 to 16 games.</p>
+          <ul class="games" id="gameList"></ul>
+          <button class="btn ghost small" id="addGame" type="button">Add a game</button>
+        </section>
+        <section>
+          <h3>Spin</h3>
+          <label class="row"><span>No repeats until every game has been played</span><input type="checkbox" id="optNoRepeat" /></label>
+          <label class="row"><span>Sound</span><input type="checkbox" id="optSound" /></label>
+          <label class="row col"><span>Spin length: <b id="spinSecsOut"></b></span><input type="range" id="optSpinSecs" min="4" max="14" step="1" /></label>
+          <label class="row"><span>Battery saver (lower detail)</span><input type="checkbox" id="optLow" /></label>
+        </section>
+        <section>
+          <h3>Tonight</h3>
+          <ol class="history" id="history"></ol>
+          <div class="btn-row">
+            <button class="btn ghost small" id="resetPlayed" type="button">Put all games back on</button>
+            <button class="btn ghost small danger" id="clearHistory" type="button">Clear history</button>
+          </div>
+        </section>
+        <section class="tips">
+          <h3>Showing it on the TV</h3>
+          <p>Open Control Center, tap Screen Mirroring and pick the TV, then turn the phone sideways. Close this panel before mirroring so guests only see the wheel.</p>
+          <p id="storageNote" class="muted"></p>
+        </section>
+      </div>
+    </aside>
+
+    <div class="loading" id="loading">
+      <div class="loading-text" id="loadingText">Setting the table</div>
+    </div>
+  </div>
+</body>
+</html>
