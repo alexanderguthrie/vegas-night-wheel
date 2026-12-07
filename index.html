@@ -12,8 +12,8 @@
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <title>Vegas Night Wheel</title>
-  <script type="module" crossorigin src="./assets/index-Bcfny3wr.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BRufX8PH.css">
+  <script type="module" crossorigin src="./assets/index-CGThDl-F.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CI_cdK1Z.css">
 </head>
 <body>
   <div id="app" class="app" data-state="Loading">
@@ -64,7 +64,8 @@
         </section>
         <section>
           <h3>Spin</h3>
-          <label class="row"><span>No repeats until every game has been played</span><input type="checkbox" id="optNoRepeat" /></label>
+          <label class="row"><span>Limit plays per game (chips on the wheel)</span><input type="checkbox" id="optNoRepeat" /></label>
+          <label class="row"><span>Plays per game</span><select id="optPlays"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
           <label class="row"><span>Sound</span><input type="checkbox" id="optSound" /></label>
           <label class="row col"><span>Spin length: <b id="spinSecsOut"></b></span><input type="range" id="optSpinSecs" min="4" max="14" step="1" /></label>
           <label class="row"><span>Battery saver (lower detail)</span><input type="checkbox" id="optLow" /></label>
@@ -73,7 +74,7 @@
           <h3>Tonight</h3>
           <ol class="history" id="history"></ol>
           <div class="btn-row">
-            <button class="btn ghost small" id="resetPlayed" type="button">Put all games back on</button>
+            <button class="btn ghost small" id="resetPlayed" type="button">Refill all chips</button>
             <button class="btn ghost small danger" id="clearHistory" type="button">Clear history</button>
           </div>
         </section>
